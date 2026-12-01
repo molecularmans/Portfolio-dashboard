@@ -307,11 +307,14 @@ def main():
         if not active:
             continue
         last_end=max((r[0] for r in fact.get("quarters",[])),default=None)
-        if fact.get("review",{}).get("checked")!=on or fact.get("review",{}).get("last_earnings")!=er.get("accession"):
+        prior_review=fact.get("review",{})
+        same_earnings=prior_review.get("last_earnings")==er.get("accession")
+        recent_stocknow=(prior_review.get("source")=="StockNow SEC" and same_earnings
+                         and (date.fromisoformat(on)-timedelta(days=1)).isoformat() <= (prior_review.get("checked") or "") <= on)
+        if not recent_stocknow and (prior_review.get("checked")!=on or not same_earnings):
             submission=fetch(f"https://data.sec.gov/submissions/CIK{str(cik).zfill(10)}.json",json_data=True)
             if submission and submission.get("filings"):
                 rows=filings(submission,on)
-                prior_review=fact.get("review",{})
                 updated_review=review(rows,cik,on,er.get("reported_on"),last_end,prior_review)
                 if updated_review and updated_review is not prior_review:
                     fact["review"]=dict(updated_review,last_earnings=er.get("accession"))
