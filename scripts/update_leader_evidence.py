@@ -6,6 +6,7 @@ import re
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -20,11 +21,21 @@ ETFS = set("QQQ SPY BITO SOXX US10Y US30Y XLV XBI IBB GLD HYPEUSD XHB VOO DIA XL
 GICS = dict(zip(("Communication Services","Consumer Discretionary","Consumer Staples","Energy","Financials","Health Care","Industrials","Information Technology","Materials","Real Estate","Utilities"), "XLC XLY XLP XLE XLF XLV XLI XLK XLB XLRE XLU".split()))
 TAGS = (("OperatingIncomeLoss",), ("RevenueFromContractWithCustomerExcludingAssessedTax","Revenues","SalesRevenueNet"))
 
+SEC_ACCESS = {}
+
+
 def fetch(url, *, json_data=False):
     # All requests are sequential, including access to the SEC archive.
+    host = urlsplit(url).hostname
+    official = host in {"data.sec.gov","www.sec.gov"}
+    if official and SEC_ACCESS.get(host) in (403,429):
+        return None
     time.sleep(.22)
     try:
         response = requests.get(url, headers=HEADERS, timeout=(5,18))
+        if official:
+            if response.status_code in (403,429) or response.ok:
+                SEC_ACCESS[host] = response.status_code
         response.raise_for_status()
         return response.json() if json_data else response.text
     except (requests.RequestException, ValueError):
@@ -156,7 +167,7 @@ def review(rows, cik, on, reported, quarter_end, old):
     oldrisk=old.get("risk",{})
     if adverse:
         risk=item("flagged",adverse["filingDate"],risk_url)
-    elif oldrisk.get("url") == primary and oldrisk.get("date")==quarterly["filingDate"] and oldrisk.get("value") in ("flagged","screened"):
+    elif oldrisk.get("url") in {primary, archive(cik,quarterly,quarterly["accessionNumber"]+"-index.htm")} and oldrisk.get("date")==quarterly["filingDate"] and oldrisk.get("value") in ("flagged","screened"):
         risk=oldrisk
     else:
         text = words(fetch(primary))
@@ -164,7 +175,7 @@ def review(rows, cik, on, reported, quarter_end, old):
             return old
         pattern = r"substantial doubt (?:exists )?(?:about|regarding) (?:our|the company.s) ability to continue as a going concern|(?:we|management) (?:identified|concluded that (?:there (?:is|was)|we had)) (?:a |one or more )?material weakness"
         risk=item("flagged" if re.search(pattern,text,re.I) else "screened",quarterly["filingDate"],primary)
-    result = dict(old,checked=on,risk=risk)
+    result = dict(old,checked=on,risk=risk,source="SEC EDGAR")
     if reported:
         closest = [r for r in recent if r["form"] in {"6-K","8-K"} and (r["form"]=="6-K" or "2.02" in r["items"])
                    and abs((date.fromisoformat(reported)-date.fromisoformat(r["filingDate"])).days)<=3]
@@ -256,7 +267,9 @@ def main():
     watch={r["ticker"] for r in load_file("user_config.json")["watchlist"]}
     earnings=load_file("watchlist_earnings.json")["records"]
     cycles=load_file("watchlist_screen.json")["screens"].get("W",{}).get("results",{})
-    prior=load_file("leader_research.json")["records"]
+    prior_snapshot=load_file("leader_research.json")
+    prior=prior_snapshot["records"]
+    SEC_ACCESS.clear()
     output={t:prior.get(t,{}) for t in sorted(watch)}
     unknown=[t for t,r in output.items() if not r.get("cik") and t not in ETFS]
     ids=fetch(SEC+"/files/company_tickers.json",json_data=True) if unknown else {}
@@ -313,7 +326,13 @@ def main():
             if rev:
                 fact["revision"]=rev
     lines=[f"    {json.dumps(k)}: {json.dumps(v,ensure_ascii=False,separators=(',',':'))}" for k,v in sorted(output.items())]
-    (DATA/"leader_research.json").write_text('{\n  "version": 1,\n  "records": {\n'+',\n'.join(lines)+'\n  }\n}\n',encoding="utf-8")
+    status = dict(prior_snapshot.get("sec_access",{}))
+    for host, code in SEC_ACCESS.items():
+        status[host] = {"date":on,"http":code}
+        if code in (403,429):
+            print(f"::warning::{host} returned HTTP {code}; retained individual filing review dates.")
+    header = '{\n  "version": 1,\n  "sec_access": '+json.dumps(status,sort_keys=True)+',\n  "records": {\n'
+    (DATA/"leader_research.json").write_text(header+',\n'.join(lines)+'\n  }\n}\n',encoding="utf-8")
     print(f"Watchlist {len(output)} | financial histories {sum(bool(v.get('quarters')) for v in output.values())} | SEC screens checked today {sum(v.get('review',{}).get('checked')==on for v in output.values())}")
 
 if __name__ == "__main__":

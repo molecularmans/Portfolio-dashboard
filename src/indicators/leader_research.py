@@ -12,13 +12,17 @@ LABELS = ("확정 주도주", "부상 주도주", "성숙 주도주")
 HORIZONS = (20, 60, 120)
 
 
-def evidence():
+def evidence_snapshot():
     try:
         with DATA.open(encoding="utf-8") as f:
             content = json.load(f)
-        return content["records"] if content.get("version") == 1 else {}
+        return content if content.get("version") == 1 and isinstance(content.get("records"),dict) else {}
     except (OSError, ValueError, KeyError, TypeError):
         return {}
+
+
+def evidence():
+    return evidence_snapshot().get("records",{})
 
 
 @lru_cache(maxsize=8)
@@ -152,7 +156,12 @@ def assess(ticker, cycle, market, fact, earnings, on, price_day=None):
     fundamentals = acceleration(fact.get("quarters",[]), cycle.get("first_date"), on)
     qend = fundamentals["quarter_end"]
     dates["실적"] = qend
-    fiscal = (earnings or {}).get("period")
+    announcement = earnings or {}
+    alternate = fact.get("reported") or {}
+    if (within(alternate.get("reported_on"),on,180) and alternate.get("period") and
+            alternate["reported_on"] > (announcement.get("reported_on") or "")):
+        announcement = alternate
+    fiscal = announcement.get("period")
     if not fiscal or not fact.get("fiscal_period") or fiscal != fact["fiscal_period"] or not within(qend,on,135):
         missing.append("최신 발표 분기 재무제표 대조")
     for field, label in (("oi_delta","분기 영업이익 가속도"),("sales_delta","분기 매출 가속도")):
@@ -175,7 +184,7 @@ def assess(ticker, cycle, market, fact, earnings, on, price_day=None):
     doc = fact.get("review",{})
     checked = doc.get("checked")
     dates["공시 점검"] = checked
-    report_date = (earnings or {}).get("reported_on","")
+    report_date = announcement.get("reported_on","")
     report_date = report_date if within(report_date,on,5000) else None
     doc_current = within(checked,on,10)
     for key,label,positive,negative in (

@@ -8,7 +8,7 @@ import streamlit as st
 from src.indicators.daily_screen import latest_closed_session_date, STAGE_LABELS
 from src.indicators.earnings_evidence import earnings_row, read_snapshot
 from src.indicators.leader_screen import CYCLE_LABELS
-from src.indicators.leader_research import LABELS, assess, evidence, latest_us_session
+from src.indicators.leader_research import LABELS, assess, evidence_snapshot, latest_us_session
 from src.indicators.weekly_screen import completed_week_start
 
 
@@ -58,6 +58,8 @@ def research_rows(tickers, daily, weekly, records, facts, now=None):
         if fact.get("cik"):
             row["기업 재무 원문"] = "https://www.sec.gov/edgar/browse/?CIK=" + str(fact["cik"])
         review = fact.get("review", {})
+        row["공시 점검 경로"] = review.get("source")
+        row["점검한 공시 유형"] = (review.get("risk") or {}).get("form")
         row["공시 원문"] = (review.get("risk") or {}).get("url")
         row["가이던스 원문"] = (review.get("guidance") or {}).get("url")
         row["추정치 출처"] = (fact.get("revision") or {}).get("url")
@@ -116,11 +118,16 @@ def render_watchlist_leaders(tickers, daily, weekly):
             })
         else:
             st.caption("실적·공시 동기화 자료를 읽을 수 없습니다.")
-    judgments = research_rows(tickers, daily, weekly, records, evidence())
+    research = evidence_snapshot()
+    judgments = research_rows(tickers, daily, weekly, records, research.get("records", {}))
     with st.expander("최종 리서치 판정", expanded=True):
         leaders = [r for r in judgments if r["최종 등급"] in LABELS]
         pending = sum(r["최종 등급"] == "판정 보류" for r in judgments)
         st.write(f"**주도주 {len(leaders)}개** · 판정 보류 {pending}개 · 전체 {len(judgments)}개")
+        limited = [r.get("date") for r in research.get("sec_access", {}).values()
+                   if r.get("http") in (403,429) and r.get("date")]
+        if limited:
+            st.caption(f"SEC 직접 조회 제한 확인일 {max(limited)} · 각 종목의 ‘공시 점검’ 날짜와 원문을 확인하세요. StockNow로 점검한 종목에는 경로가 따로 표시됩니다.")
         ready_leaders = [r["종목"] for r in leaders if r["일봉 판정"] == STAGE_LABELS["ready"]]
         st.write(f"**주도주이면서 당일 진입 조건 충족 ({len(ready_leaders)})** · " + (", ".join(ready_leaders) or "없음"))
         if not leaders and pending:
