@@ -98,6 +98,18 @@ render_watchlist_leaders(["AAPL","SPY"],screens["D"],screens["W"])
         self.assertEqual([r["종목"] for r in rows],watch)
         self.assertTrue(all("일봉 판정" in r and "판정 근거" in r for r in rows))
         print("Dashboard research coverage:",dict(Counter(r["최종 등급"] for r in rows)))
+    def test_newer_stocknow_announcement_blocks_prior_financials(self):
+        self.fact["reported"]={"reported_on":"2026-11-26","period":"FY2026 Q4"}
+        self.assertIn("최신 발표 분기",self.grade()["미확인 항목"])
+    def test_stop_sec_requests_after_access_is_denied(self):
+        from unittest.mock import Mock
+        denied=Mock(status_code=403,ok=False)
+        denied.raise_for_status.side_effect=updater.requests.HTTPError()
+        with patch.dict(updater.SEC_ACCESS,{},clear=True), patch.object(updater.requests,"get",return_value=denied) as get, patch.object(updater.time,"sleep"):
+            self.assertIsNone(updater.fetch("https://data.sec.gov/submissions/CIK0000000001.json",json_data=True))
+            self.assertIsNone(updater.fetch("https://data.sec.gov/submissions/CIK0000000002.json",json_data=True))
+            self.assertEqual(get.call_count,1)
+            self.assertEqual(updater.SEC_ACCESS["data.sec.gov"],403)
     def test_snapshot_keeps_only_public_filing_links(self):
         facts=updater.load_file("leader_research.json")["records"]
         for f in facts.values():
