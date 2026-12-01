@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 01:33:35",
+  "updated_at": "2026-12-01 01:35:49",
   "groups": [
     {
       "group_name": "지수",
@@ -574,12 +574,6 @@
       "sort_order": 16
     },
     {
-      "ticker": "BB",
-      "name": "",
-      "group_name": "소프트웨어",
-      "sort_order": 17
-    },
-    {
       "ticker": "LLY",
       "name": "",
       "group_name": "헬스케어,바이오",
@@ -842,6 +836,12 @@
       "name": "",
       "group_name": "피지컬AI",
       "sort_order": 2
+    },
+    {
+      "ticker": "BB",
+      "name": "",
+      "group_name": "피지컬AI",
+      "sort_order": 3
     },
     {
       "ticker": "XHB",
