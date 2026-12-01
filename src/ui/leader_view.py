@@ -124,6 +124,13 @@ def render_watchlist_leaders(tickers, daily, weekly):
         leaders = [r for r in judgments if r["최종 등급"] in LABELS]
         pending = sum(r["최종 등급"] == "판정 보류" for r in judgments)
         st.write(f"**주도주 {len(leaders)}개** · 판정 보류 {pending}개 · 전체 {len(judgments)}개")
+        eligible = [t for t in tickers if (weekly.get("results",{}).get(t,{}).get("cycle") or {}).get("state") in ("candidate","emerging")
+                    and not research.get("records",{}).get(t,{}).get("nonissuer")]
+        reports = [research.get("records",{}).get(t,{}).get("review") or {} for t in eligible]
+        today = pd.Timestamp.now(tz="Asia/Seoul").date().isoformat()
+        checked = sum(r.get("source") == "StockNow SEC" and r.get("checked") == today for r in reports)
+        if eligible:
+            st.caption(f"StockNow SEC 공시 · {today} 점검 {checked}/{len(eligible)}개 기업 · 종목별 원문과 마지막 점검일은 표에서 확인할 수 있습니다.")
         limited = [r.get("date") for r in research.get("sec_access", {}).values()
                    if r.get("http") in (403,429) and r.get("date")]
         if limited:
