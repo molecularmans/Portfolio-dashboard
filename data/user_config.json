@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27 04:50:29",
+  "updated_at": "2026-12-01 01:33:35",
   "groups": [
     {
       "group_name": "지수",
@@ -992,6 +992,12 @@
       "name": "",
       "group_name": "소비재,산업재",
       "sort_order": 14
+    },
+    {
+      "ticker": "DIS",
+      "name": "",
+      "group_name": "소비재,산업재",
+      "sort_order": 15
     },
     {
       "ticker": "RKT",
