@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T09:57:53+09:00",
+  "updated_at": "2026-12-05T09:57:02+09:00",
   "records": {
     "AAPL": {
       "reported_on": "2026-11-03",
@@ -299,8 +299,8 @@
       "eps_estimate": 3.24,
       "revenue": 11630000000,
       "revenue_estimate": 11462351312,
-      "accession": "0001108524-26-000258",
-      "form": "8-K"
+      "accession": "0001108524-26-000260",
+      "form": "10-Q"
     },
     "CRWD": {
       "reported_on": "2026-11-23",
@@ -1249,8 +1249,8 @@
       "eps_estimate": 0.41,
       "revenue": 1735375000,
       "revenue_estimate": 1653719936,
-      "accession": "0001640147-26-000046",
-      "form": "8-K"
+      "accession": "0001640147-26-000051",
+      "form": "10-Q"
     },
     "SPCX": {
       "reported_on": "2026-10-21",
@@ -1419,8 +1419,8 @@
       "eps_estimate": 2.21,
       "revenue": 953436000,
       "revenue_estimate": 934916088,
-      "accession": "0001393052-26-000046",
-      "form": "8-K"
+      "accession": "0001393052-26-000050",
+      "form": "10-Q"
     },
     "VMRK": {
       "reported_on": "2026-11-05",
