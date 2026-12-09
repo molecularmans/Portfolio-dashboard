@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T09:57:02+09:00",
+  "updated_at": "2026-12-09T09:57:18+09:00",
   "records": {
     "AAPL": {
       "reported_on": "2026-11-03",
@@ -123,14 +123,14 @@
       "form": "10-Q"
     },
     "AVAV": {
-      "reported_on": "2026-09-10",
-      "period": "FY2027 Q1",
-      "eps": 0.59,
-      "eps_estimate": 0.24,
-      "revenue": 480490000,
-      "revenue_estimate": 458453704,
-      "accession": "0001104659-26-106423",
-      "form": "10-Q"
+      "reported_on": "2026-12-09",
+      "period": "FY2027 Q2",
+      "eps": 0.89,
+      "eps_estimate": 0.43,
+      "revenue": 549470000,
+      "revenue_estimate": 508592200,
+      "accession": "0001104659-26-135575",
+      "form": "8-K"
     },
     "AVGO": {
       "reported_on": "2026-09-03",
@@ -143,14 +143,14 @@
       "form": "10-Q"
     },
     "AZO": {
-      "reported_on": "2026-09-22",
-      "period": "FY2026 Q4",
-      "eps": 56.05,
-      "eps_estimate": 54.1,
-      "revenue": 6595000000,
-      "revenue_estimate": 6705813216,
-      "accession": "0001104659-26-118791",
-      "form": "10-K"
+      "reported_on": "2026-12-08",
+      "period": "FY2027 Q1",
+      "eps": 37.51,
+      "eps_estimate": 35.45,
+      "revenue": 4962000000,
+      "revenue_estimate": 4946581464,
+      "accession": "0001171843-26-007951",
+      "form": "8-K"
     },
     "BA": {
       "reported_on": "2026-10-27",
@@ -1392,6 +1392,16 @@
       "accession": "0000097476-26-000169",
       "form": "10-Q"
     },
+    "U": {
+      "reported_on": "2026-11-05",
+      "period": "FY2026 Q3",
+      "eps": 0.44,
+      "eps_estimate": 0.31,
+      "revenue": 622092000,
+      "revenue_estimate": 567055608,
+      "accession": "0001810806-26-000055",
+      "form": "10-Q"
+    },
     "UWMC": {
       "reported_on": "2026-11-04",
       "period": "FY2026 Q3",
@@ -1483,14 +1493,14 @@
       "form": "10-Q"
     },
     "YEXT": {
-      "reported_on": "2026-09-01",
-      "period": "FY2027 Q2",
+      "reported_on": "2026-12-08",
+      "period": "FY2027 Q3",
       "eps": 0.21,
-      "eps_estimate": 0.16,
-      "revenue": 111103000,
-      "revenue_estimate": 111300000,
-      "accession": "0001628280-26-059706",
-      "form": "8-K"
+      "eps_estimate": 0.18,
+      "revenue": 111778000,
+      "revenue_estimate": 111800000,
+      "accession": "0001628280-26-077812",
+      "form": "10-Q"
     },
     "ZBRA": {
       "reported_on": "2026-11-03",
