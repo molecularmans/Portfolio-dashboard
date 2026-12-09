@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 02:57:17",
+  "updated_at": "2026-12-09 02:57:23",
   "groups": [
     {
       "group_name": "지수",
@@ -116,6 +116,12 @@
       "name": "",
       "group_name": "주도주후보",
       "sort_order": 0
+    },
+    {
+      "ticker": "BB",
+      "name": "",
+      "group_name": "주도주후보",
+      "sort_order": 1
     },
     {
       "ticker": "NVDA",
@@ -818,12 +824,6 @@
       "name": "",
       "group_name": "피지컬AI",
       "sort_order": 2
-    },
-    {
-      "ticker": "BB",
-      "name": "",
-      "group_name": "피지컬AI",
-      "sort_order": 3
     },
     {
       "ticker": "XHB",
