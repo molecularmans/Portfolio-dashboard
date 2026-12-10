@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T09:57:18+09:00",
+  "updated_at": "2026-12-10T09:58:26+09:00",
   "records": {
     "AAPL": {
       "reported_on": "2026-11-03",
@@ -133,14 +133,14 @@
       "form": "8-K"
     },
     "AVGO": {
-      "reported_on": "2026-09-03",
-      "period": "FY2026 Q3",
-      "eps": 3.32,
-      "eps_estimate": 3.16,
-      "revenue": 29591000000,
-      "revenue_estimate": 29441605760,
-      "accession": "0001730168-26-000080",
-      "form": "10-Q"
+      "reported_on": "2026-12-10",
+      "period": "FY2026 Q4",
+      "eps": 3.91,
+      "eps_estimate": 3.75,
+      "revenue": 35442000000,
+      "revenue_estimate": 34887008824,
+      "accession": "0001730168-26-000089",
+      "form": "8-K"
     },
     "AZO": {
       "reported_on": "2026-12-08",
@@ -190,16 +190,6 @@
       "revenue": 5676000000,
       "revenue_estimate": 5560761424,
       "accession": "0001390777-26-000120",
-      "form": "10-Q"
-    },
-    "CAKE": {
-      "reported_on": "2026-10-28",
-      "period": "FY2026 Q3",
-      "eps": 1.02,
-      "eps_estimate": 0.95,
-      "revenue": 1033000000,
-      "revenue_estimate": 1002859984,
-      "accession": "0001104659-26-121460",
       "form": "10-Q"
     },
     "CBRS": {
@@ -289,8 +279,8 @@
       "eps_estimate": 1.23,
       "revenue": 540189000,
       "revenue_estimate": 531565264,
-      "accession": "0001628280-26-076473",
-      "form": "8-K"
+      "accession": "0001628280-26-076748",
+      "form": "10-Q"
     },
     "CRM": {
       "reported_on": "2026-12-03",
@@ -460,6 +450,16 @@
       "revenue": 280547000,
       "revenue_estimate": 270534536,
       "accession": "0001039399-26-000043",
+      "form": "10-Q"
+    },
+    "FROG": {
+      "reported_on": "2026-11-06",
+      "period": "FY2026 Q3",
+      "eps": 0.32,
+      "eps_estimate": 0.18,
+      "revenue": 179170000,
+      "revenue_estimate": 165500016,
+      "accession": "0001193125-26-451981",
       "form": "10-Q"
     },
     "GE": {
@@ -922,26 +922,6 @@
       "accession": "0001373715-26-000096",
       "form": "10-Q"
     },
-    "NSIT": {
-      "reported_on": "2026-11-05",
-      "period": "FY2026 Q3",
-      "eps": 3.59,
-      "eps_estimate": 2.8,
-      "revenue": 2441510000,
-      "revenue_estimate": 2144664000,
-      "accession": "0000932696-26-000081",
-      "form": "10-Q"
-    },
-    "NTAP": {
-      "reported_on": "2026-12-02",
-      "period": "FY2027 Q2",
-      "eps": 2.84,
-      "eps_estimate": 2.51,
-      "revenue": 2300000000,
-      "revenue_estimate": 2110628304,
-      "accession": "0001193125-26-483827",
-      "form": "10-Q"
-    },
     "NTRA": {
       "reported_on": "2026-11-06",
       "period": "FY2026 Q3",
@@ -1189,8 +1169,8 @@
       "eps_estimate": 1.85,
       "revenue": 6256000000,
       "revenue_estimate": 6230000000,
-      "accession": "0000745732-26-000047",
-      "form": "8-K"
+      "accession": "0000745732-26-000050",
+      "form": "10-Q"
     },
     "RTX": {
       "reported_on": "2026-10-20",
@@ -1510,16 +1490,6 @@
       "revenue": 1614000000,
       "revenue_estimate": 1568570464,
       "accession": "0001628280-26-069444",
-      "form": "10-Q"
-    },
-    "ZETA": {
-      "reported_on": "2026-11-10",
-      "period": "FY2026 Q3",
-      "eps": 0.38,
-      "eps_estimate": 0.23,
-      "revenue": 492658000,
-      "revenue_estimate": 470961464,
-      "accession": "0001193125-26-453696",
       "form": "10-Q"
     }
   }
