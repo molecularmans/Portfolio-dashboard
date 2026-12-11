@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T09:58:26+09:00",
+  "updated_at": "2026-12-11T09:57:13+09:00",
   "records": {
     "AAPL": {
       "reported_on": "2026-11-03",
@@ -263,13 +263,13 @@
       "form": "10-Q"
     },
     "COST": {
-      "reported_on": "2026-09-25",
-      "period": "FY2026 Q4",
-      "eps": 6.75,
-      "eps_estimate": 6.52,
-      "revenue": 95723000000,
-      "revenue_estimate": 94872907560,
-      "accession": "0000909832-26-000096",
+      "reported_on": "2026-12-11",
+      "period": "FY2027 Q1",
+      "eps": 5.66,
+      "eps_estimate": 4.93,
+      "revenue": 75767000000,
+      "revenue_estimate": 74900440088,
+      "accession": "0000909832-26-000181",
       "form": "8-K"
     },
     "CRDO": {
@@ -989,8 +989,8 @@
       "eps_estimate": 0.83,
       "revenue": 834000000,
       "revenue_estimate": 816040888,
-      "accession": "0001660134-26-000086",
-      "form": "8-K"
+      "accession": "0001660134-26-000087",
+      "form": "10-Q"
     },
     "ON": {
       "reported_on": "2026-11-03",
