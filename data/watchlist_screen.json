@@ -2,7 +2,7 @@
   "schema_version": 1,
   "screens": {
     "D": {
-      "scan_day": "2026-12-11",
+      "scan_day": "2026-12-14",
       "tickers": [
         "QQQ",
         "SPY",
@@ -2945,7 +2945,7 @@
           }
         }
       },
-      "completed_at": "2026-12-15T09:38+09:00",
+      "completed_at": "2026-12-15T09:51+09:00",
       "engine_version": "v5"
     },
     "W": {
