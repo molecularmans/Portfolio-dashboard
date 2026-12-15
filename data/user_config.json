@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:36:20",
+  "updated_at": "2026-12-15 07:08:20",
   "groups": [
     {
       "group_name": "지수",
@@ -152,6 +152,12 @@
       "name": "",
       "group_name": "주도주후보",
       "sort_order": 6
+    },
+    {
+      "ticker": "KODK",
+      "name": "",
+      "group_name": "주도주후보",
+      "sort_order": 7
     },
     {
       "ticker": "NVDA",
