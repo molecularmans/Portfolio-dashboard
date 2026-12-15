@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T09:57:13+09:00",
+  "updated_at": "2026-12-15T09:57:00+09:00",
   "records": {
     "AAPL": {
       "reported_on": "2026-11-03",
@@ -1003,14 +1003,14 @@
       "form": "10-Q"
     },
     "ORCL": {
-      "reported_on": "2026-09-11",
-      "period": "FY2027 Q1",
-      "eps": 1.92,
-      "eps_estimate": 1.67,
-      "revenue": 19345000000,
-      "revenue_estimate": 19129282424,
-      "accession": "0001193125-26-389274",
-      "form": "10-Q"
+      "reported_on": "2026-12-15",
+      "period": "FY2027 Q2",
+      "eps": 2.04,
+      "eps_estimate": 1.82,
+      "revenue": 22089000000,
+      "revenue_estimate": 21314378816,
+      "accession": "0001193125-26-495937",
+      "form": "8-K"
     },
     "ORLY": {
       "reported_on": "2026-10-29",
