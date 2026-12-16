@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 07:08:20",
+  "updated_at": "2026-12-16 01:01:21",
   "groups": [
     {
       "group_name": "지수",
@@ -110,6 +110,12 @@
       "name": "",
       "group_name": "지수",
       "sort_order": 5
+    },
+    {
+      "ticker": "DIA",
+      "name": "",
+      "group_name": "지수",
+      "sort_order": 6
     },
     {
       "ticker": "TMO",
