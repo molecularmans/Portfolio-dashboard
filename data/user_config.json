@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 01:01:21",
+  "updated_at": "2026-12-16 01:01:50",
   "groups": [
     {
       "group_name": "지수",
@@ -88,31 +88,31 @@
       "sort_order": 1
     },
     {
-      "ticker": "BITO",
+      "ticker": "DIA",
       "name": "",
       "group_name": "지수",
       "sort_order": 2
     },
     {
-      "ticker": "SOXX",
+      "ticker": "BITO",
       "name": "",
       "group_name": "지수",
       "sort_order": 3
     },
     {
-      "ticker": "US10Y",
+      "ticker": "SOXX",
       "name": "",
       "group_name": "지수",
       "sort_order": 4
     },
     {
-      "ticker": "US30Y",
+      "ticker": "US10Y",
       "name": "",
       "group_name": "지수",
       "sort_order": 5
     },
     {
-      "ticker": "DIA",
+      "ticker": "US30Y",
       "name": "",
       "group_name": "지수",
       "sort_order": 6
