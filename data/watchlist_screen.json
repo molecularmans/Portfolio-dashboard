@@ -2,7 +2,7 @@
   "schema_version": 1,
   "screens": {
     "D": {
-      "scan_day": "2026-12-15",
+      "scan_day": "2026-12-16",
       "tickers": [
         "QQQ",
         "SPY",
@@ -322,7 +322,7 @@
           }
         },
         "DGX": {
-          "stage": "watch",
+          "stage": "hold",
           "date": "2026-12-16",
           "research_market": {
             "date": "2026-12-16",
@@ -1150,7 +1150,11 @@
           "date": "2026-12-16",
           "research_market": {
             "date": "2026-12-16",
-            "stock": {},
+            "stock": {
+              "20": -0.369,
+              "60": 2.74,
+              "120": -3.94
+            },
             "sector": {
               "20": -4.783,
               "60": 2.556,
@@ -1408,11 +1412,15 @@
           }
         },
         "NTSK": {
-          "stage": "hold",
+          "stage": "watch",
           "date": "2026-12-16",
           "research_market": {
             "date": "2026-12-16",
-            "stock": {},
+            "stock": {
+              "20": 76.082,
+              "60": 102.331,
+              "120": 251.012
+            },
             "sector": {
               "20": 0.839,
               "60": -10.256,
@@ -2982,7 +2990,7 @@
           }
         }
       },
-      "completed_at": "2026-12-17T09:26+09:00",
+      "completed_at": "2026-12-17T09:41+09:00",
       "engine_version": "v5"
     },
     "W": {
