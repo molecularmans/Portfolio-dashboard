@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T09:57:02+09:00",
+  "updated_at": "2026-12-17T09:57:31+09:00",
   "records": {
     "AAPL": {
       "reported_on": "2026-11-03",
@@ -713,14 +713,14 @@
       "form": "10-Q"
     },
     "LEN": {
-      "reported_on": "2026-09-17",
-      "period": "FY2026 Q3",
-      "eps": 1.23,
-      "eps_estimate": 1.29,
-      "revenue": 8046000000,
-      "revenue_estimate": 8362597120,
-      "accession": "0001628280-26-064557",
-      "form": "10-Q"
+      "reported_on": "2026-12-17",
+      "period": "FY2026 Q4",
+      "eps": 0.79,
+      "eps_estimate": 1.44,
+      "revenue": 7646000000,
+      "revenue_estimate": 8734693328,
+      "accession": "0001628280-26-079770",
+      "form": "8-K"
     },
     "LHX": {
       "reported_on": "2026-10-29",
@@ -959,8 +959,8 @@
       "eps_estimate": 2.47,
       "revenue": 115844000000,
       "revenue_estimate": 108769523120,
-      "accession": "0001045810-26-000088",
-      "form": "8-K"
+      "accession": "0001045810-26-000101",
+      "form": "10-Q"
     },
     "NVR": {
       "reported_on": "2026-10-22",
@@ -1019,8 +1019,8 @@
       "eps_estimate": 1.82,
       "revenue": 22089000000,
       "revenue_estimate": 21314378816,
-      "accession": "0001193125-26-495937",
-      "form": "8-K"
+      "accession": "0001193125-26-497485",
+      "form": "10-Q"
     },
     "ORLY": {
       "reported_on": "2026-10-29",
