@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 06:16:16",
+  "updated_at": "2026-12-20 06:17:23",
   "groups": [
     {
       "group_name": "지수",
@@ -620,6 +620,12 @@
       "name": "",
       "group_name": "소프트웨어",
       "sort_order": 19
+    },
+    {
+      "ticker": "AKAM",
+      "name": "",
+      "group_name": "소프트웨어",
+      "sort_order": 20
     },
     {
       "ticker": "LLY",
