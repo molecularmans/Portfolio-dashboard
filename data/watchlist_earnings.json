@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:00:23+09:00",
+  "updated_at": "2026-12-21T09:57:13+09:00",
   "records": {
     "AAPL": {
       "reported_on": "2026-11-03",
@@ -31,6 +31,16 @@
       "revenue_estimate": 443344512,
       "accession": "0001423689-26-000148",
       "form": "10-Q"
+    },
+    "AKAM": {
+      "reported_on": "2026-11-06",
+      "period": "FY2026 Q3",
+      "eps": 1.77,
+      "eps_estimate": 1.52,
+      "revenue": 1121961000,
+      "revenue_estimate": 1118292432,
+      "accession": "0001086222-26-000097",
+      "form": "8-K"
     },
     "ALAB": {
       "reported_on": "2026-11-04",
@@ -120,6 +130,16 @@
       "revenue": 234632000,
       "revenue_estimate": 216743744,
       "accession": "0001441683-26-000061",
+      "form": "10-Q"
+    },
+    "ATEN": {
+      "reported_on": "2026-11-06",
+      "period": "FY2026 Q3",
+      "eps": 0.31,
+      "eps_estimate": 0.26,
+      "revenue": 91550000,
+      "revenue_estimate": 83867280,
+      "accession": "0001628280-26-071687",
       "form": "10-Q"
     },
     "AVAV": {
@@ -762,6 +782,16 @@
       "accession": "0000707549-26-000054",
       "form": "10-Q"
     },
+    "LSCC": {
+      "reported_on": "2026-11-03",
+      "period": "FY2026 Q3",
+      "eps": 0.72,
+      "eps_estimate": 0.5,
+      "revenue": 291035000,
+      "revenue_estimate": 256012632,
+      "accession": "0001193125-26-445613",
+      "form": "10-Q"
+    },
     "MA": {
       "reported_on": "2026-10-29",
       "period": "FY2026 Q3",
@@ -1142,6 +1172,16 @@
       "accession": "0001628280-26-073568",
       "form": "10-Q"
     },
+    "RDWR": {
+      "reported_on": "2026-10-28",
+      "period": "FY2026 Q3",
+      "eps": 0.32,
+      "eps_estimate": 0.29,
+      "revenue": 84364000,
+      "revenue_estimate": 83034000,
+      "accession": null,
+      "form": null
+    },
     "RITM": {
       "reported_on": "2026-10-23",
       "period": "FY2026 Q3",
@@ -1201,6 +1241,16 @@
       "revenue_estimate": 36918320,
       "accession": "0000930236-26-000035",
       "form": "10-Q"
+    },
+    "SILC": {
+      "reported_on": "2026-10-29",
+      "period": "FY2026 Q3",
+      "eps": 0.04,
+      "eps_estimate": -0.04,
+      "revenue": 26720000,
+      "revenue_estimate": 25451000,
+      "accession": "0001178913-26-004900",
+      "form": "6-K"
     },
     "SMCI": {
       "reported_on": "2026-11-04",
