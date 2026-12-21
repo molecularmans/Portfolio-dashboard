@@ -20,6 +20,7 @@
         "ANET",
         "U",
         "KODK",
+        "LSCC",
         "NVDA",
         "AAPL",
         "MSFT",
@@ -92,6 +93,10 @@
         "NET",
         "DDOG",
         "INOD",
+        "ATEN",
+        "SILC",
+        "RDWR",
+        "AKAM",
         "LLY",
         "XLV",
         "XBI",
@@ -403,12 +408,30 @@
             "etf": null
           }
         },
+        "LSCC": {
+          "stage": "watch",
+          "date": "2026-12-18",
+          "research_market": {
+            "date": "2026-12-18",
+            "stock": {
+              "20": 64.928,
+              "60": 56.317,
+              "120": 23.041
+            },
+            "sector": {},
+            "etf": null
+          }
+        },
         "NVDA": {
           "stage": "hold",
           "date": "2026-12-18",
           "research_market": {
             "date": "2026-12-18",
-            "stock": {},
+            "stock": {
+              "20": -5.047,
+              "60": -32.14,
+              "120": -27.195
+            },
             "sector": {
               "20": 2.777,
               "60": -8.702,
@@ -422,7 +445,11 @@
           "date": "2026-12-18",
           "research_market": {
             "date": "2026-12-18",
-            "stock": {},
+            "stock": {
+              "20": -5.219,
+              "60": 5.502,
+              "120": 18.951
+            },
             "sector": {
               "20": 2.777,
               "60": -8.702,
@@ -432,11 +459,15 @@
           }
         },
         "MSFT": {
-          "stage": "unavailable",
-          "date": "2026-12-17",
+          "stage": "hold",
+          "date": "2026-12-18",
           "research_market": {
             "date": "2026-12-18",
-            "stock": {},
+            "stock": {
+              "20": -11.202,
+              "60": -4.141,
+              "120": 23.711
+            },
             "sector": {
               "20": 2.777,
               "60": -8.702,
@@ -646,15 +677,11 @@
           }
         },
         "MU": {
-          "stage": "hold",
-          "date": "2026-12-18",
+          "stage": "unavailable",
+          "date": null,
           "research_market": {
             "date": "2026-12-18",
-            "stock": {
-              "20": 14.85,
-              "60": -20.484,
-              "120": -28.085
-            },
+            "stock": {},
             "sector": {
               "20": 2.777,
               "60": -8.702,
@@ -1278,7 +1305,7 @@
           }
         },
         "MOD": {
-          "stage": "hold",
+          "stage": "watch",
           "date": "2026-12-18",
           "research_market": {
             "date": "2026-12-18",
@@ -1649,6 +1676,62 @@
               "120": -9.541
             },
             "etf": "XLK"
+          }
+        },
+        "ATEN": {
+          "stage": "watch",
+          "date": "2026-12-18",
+          "research_market": {
+            "date": "2026-12-18",
+            "stock": {
+              "20": 33.862,
+              "60": 75.261,
+              "120": 20.825
+            },
+            "sector": {},
+            "etf": null
+          }
+        },
+        "SILC": {
+          "stage": "hold",
+          "date": "2026-12-18",
+          "research_market": {
+            "date": "2026-12-18",
+            "stock": {
+              "20": 111.436,
+              "60": 8.093,
+              "120": 13.174
+            },
+            "sector": {},
+            "etf": null
+          }
+        },
+        "RDWR": {
+          "stage": "watch",
+          "date": "2026-12-18",
+          "research_market": {
+            "date": "2026-12-18",
+            "stock": {
+              "20": 38.842,
+              "60": 64.327,
+              "120": 55.956
+            },
+            "sector": {},
+            "etf": null
+          }
+        },
+        "AKAM": {
+          "stage": "hold",
+          "date": "2026-12-18",
+          "research_market": {
+            "date": "2026-12-18",
+            "stock": {
+              "20": 28.002,
+              "60": 12.812,
+              "120": 2.847
+            },
+            "sector": {},
+            "etf": null
           }
         },
         "LLY": {
@@ -2654,7 +2737,7 @@
           }
         },
         "CLX": {
-          "stage": "hold",
+          "stage": "watch",
           "date": "2026-12-18",
           "research_market": {
             "date": "2026-12-18",
@@ -2978,7 +3061,7 @@
           }
         }
       },
-      "completed_at": "2026-12-19T10:06+09:00",
+      "completed_at": "2026-12-21T11:05+09:00",
       "engine_version": "v5"
     },
     "W": {
@@ -3000,6 +3083,7 @@
         "ANET",
         "U",
         "KODK",
+        "LSCC",
         "NVDA",
         "AAPL",
         "MSFT",
@@ -3072,6 +3156,10 @@
         "NET",
         "DDOG",
         "INOD",
+        "ATEN",
+        "SILC",
+        "RDWR",
+        "AKAM",
         "LLY",
         "XLV",
         "XBI",
@@ -3162,7 +3250,7 @@
           "pivot": 762.86,
           "stop": 606.2293,
           "risk_pct": 10.6,
-          "volume_ratio": 1.12,
+          "volume_ratio": 1.23,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3179,7 +3267,7 @@
           "pivot": 779.0805,
           "stop": 684.5187,
           "risk_pct": 5.9,
-          "volume_ratio": 1.45,
+          "volume_ratio": 1.6,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3196,7 +3284,7 @@
           "pivot": 543.051,
           "stop": 478.2868,
           "risk_pct": 3.4,
-          "volume_ratio": 0.9,
+          "volume_ratio": 1.03,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3213,7 +3301,7 @@
           "pivot": 303.155,
           "stop": 255.2845,
           "risk_pct": 4.3,
-          "volume_ratio": 1.19,
+          "volume_ratio": 1.34,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3230,7 +3318,7 @@
           "pivot": 23.2587,
           "stop": 12.09,
           "risk_pct": 0.1,
-          "volume_ratio": 0.14,
+          "volume_ratio": 0.15,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3247,7 +3335,7 @@
           "pivot": 198.5088,
           "stop": 117.9991,
           "risk_pct": 20.7,
-          "volume_ratio": 1.93,
+          "volume_ratio": 2.07,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3280,7 +3368,7 @@
           "pivot": 727.0514,
           "stop": 683.0874,
           "risk_pct": 4.1,
-          "volume_ratio": 0.97,
+          "volume_ratio": 1.11,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -3299,7 +3387,7 @@
           "pivot": 11.47,
           "stop": 9.2515,
           "risk_pct": 27.3,
-          "volume_ratio": 1.52,
+          "volume_ratio": 1.99,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -3318,7 +3406,7 @@
           "pivot": 122.67,
           "stop": 102.8896,
           "risk_pct": 14.6,
-          "volume_ratio": 1.1,
+          "volume_ratio": 1.15,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -3337,7 +3425,7 @@
           "pivot": 274.88,
           "stop": 251.6162,
           "risk_pct": 7.4,
-          "volume_ratio": 0.92,
+          "volume_ratio": 1.08,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -3356,7 +3444,7 @@
           "pivot": 191.05,
           "stop": 164.2931,
           "risk_pct": 6.6,
-          "volume_ratio": 1.3,
+          "volume_ratio": 1.34,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -3375,7 +3463,7 @@
           "pivot": 217.4099,
           "stop": 190.0846,
           "risk_pct": 16.0,
-          "volume_ratio": 1.18,
+          "volume_ratio": 1.42,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -3394,7 +3482,7 @@
           "pivot": 56.21,
           "stop": 46.3792,
           "risk_pct": 7.1,
-          "volume_ratio": 0.94,
+          "volume_ratio": 1.05,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -3413,7 +3501,24 @@
           "pivot": 10.31,
           "stop": 8.7831,
           "risk_pct": 13.9,
-          "volume_ratio": 4.91,
+          "volume_ratio": 5.48,
+          "cycle": {
+            "date": "2026-12-14",
+            "state": "other"
+          }
+        },
+        "LSCC": {
+          "stage": "watch",
+          "date": "2026-12-14",
+          "reason": "중기 상승 구조를 관찰합니다. 주봉 돌파·거래량·위험 조건은 아직 확인되지 않았습니다.",
+          "close": 185.09,
+          "ma13": 121.4123,
+          "ma26": 123.3927,
+          "ma52": 114.5569,
+          "pivot": 155.74,
+          "stop": 121.4123,
+          "risk_pct": 34.4,
+          "volume_ratio": 2.97,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3430,7 +3535,7 @@
           "pivot": 242.9816,
           "stop": 123.88,
           "risk_pct": 12.3,
-          "volume_ratio": 1.73,
+          "volume_ratio": 1.81,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3447,7 +3552,7 @@
           "pivot": 360.83,
           "stop": 325.0831,
           "risk_pct": 3.8,
-          "volume_ratio": 1.49,
+          "volume_ratio": 1.61,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -3466,7 +3571,7 @@
           "pivot": 558.072,
           "stop": 435.701,
           "risk_pct": 3.6,
-          "volume_ratio": 1.37,
+          "volume_ratio": 1.43,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3483,7 +3588,7 @@
           "pivot": 383.9369,
           "stop": 262.07,
           "risk_pct": 7.2,
-          "volume_ratio": 1.22,
+          "volume_ratio": 1.27,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3500,7 +3605,7 @@
           "pivot": 287.2,
           "stop": 253.8585,
           "risk_pct": 4.0,
-          "volume_ratio": 1.2,
+          "volume_ratio": 1.27,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3517,7 +3622,7 @@
           "pivot": 430.495,
           "stop": 376.8892,
           "risk_pct": 4.2,
-          "volume_ratio": 0.96,
+          "volume_ratio": 1.04,
           "cycle": {
             "date": "2026-12-14",
             "state": "emerging"
@@ -3550,7 +3655,7 @@
           "pivot": 779.2234,
           "stop": 663.5718,
           "risk_pct": 6.9,
-          "volume_ratio": 0.79,
+          "volume_ratio": 0.82,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3567,7 +3672,7 @@
           "pivot": 286.24,
           "stop": 85.03,
           "risk_pct": 17.0,
-          "volume_ratio": 1.01,
+          "volume_ratio": 1.05,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3584,7 +3689,7 @@
           "pivot": 59.1552,
           "stop": 45.8161,
           "risk_pct": 2.7,
-          "volume_ratio": 0.92,
+          "volume_ratio": 1.04,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3601,7 +3706,7 @@
           "pivot": 317.2,
           "stop": 284.2491,
           "risk_pct": 5.2,
-          "volume_ratio": 1.61,
+          "volume_ratio": 1.67,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -3620,7 +3725,7 @@
           "pivot": 89.77,
           "stop": 70.69,
           "risk_pct": 1.5,
-          "volume_ratio": 0.94,
+          "volume_ratio": 0.98,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3645,7 +3750,7 @@
           "pivot": 658.52,
           "stop": 510.7131,
           "risk_pct": 0.4,
-          "volume_ratio": 1.01,
+          "volume_ratio": 1.06,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3662,7 +3767,7 @@
           "pivot": 1108.5459,
           "stop": 548.13,
           "risk_pct": 32.0,
-          "volume_ratio": 1.48,
+          "volume_ratio": 1.59,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3679,7 +3784,7 @@
           "pivot": 127.44,
           "stop": 49.155,
           "risk_pct": 16.4,
-          "volume_ratio": 0.94,
+          "volume_ratio": 0.99,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3696,7 +3801,7 @@
           "pivot": 391.365,
           "stop": 247.1877,
           "risk_pct": 15.7,
-          "volume_ratio": 0.83,
+          "volume_ratio": 0.93,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3713,7 +3818,7 @@
           "pivot": 55.4409,
           "stop": 34.05,
           "risk_pct": 15.1,
-          "volume_ratio": 0.75,
+          "volume_ratio": 0.78,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3730,7 +3835,7 @@
           "pivot": 177.0882,
           "stop": 96.37,
           "risk_pct": 20.1,
-          "volume_ratio": 0.88,
+          "volume_ratio": 1.04,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3747,7 +3852,7 @@
           "pivot": 301.2043,
           "stop": 117.7975,
           "risk_pct": 32.8,
-          "volume_ratio": 1.04,
+          "volume_ratio": 1.09,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3764,7 +3869,7 @@
           "pivot": 401.7399,
           "stop": 167.14,
           "risk_pct": 30.5,
-          "volume_ratio": 1.0,
+          "volume_ratio": 1.05,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3781,7 +3886,7 @@
           "pivot": 431.9433,
           "stop": 335.5754,
           "risk_pct": 14.2,
-          "volume_ratio": 1.91,
+          "volume_ratio": 1.99,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3798,7 +3903,7 @@
           "pivot": 432.3573,
           "stop": 299.3066,
           "risk_pct": 18.5,
-          "volume_ratio": 1.36,
+          "volume_ratio": 1.4,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3815,7 +3920,7 @@
           "pivot": 562.3059,
           "stop": 289.47,
           "risk_pct": 11.8,
-          "volume_ratio": 1.2,
+          "volume_ratio": 1.25,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3832,7 +3937,7 @@
           "pivot": 351.9984,
           "stop": 171.2568,
           "risk_pct": 13.1,
-          "volume_ratio": 1.35,
+          "volume_ratio": 1.41,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3849,7 +3954,7 @@
           "pivot": 214.2335,
           "stop": 122.385,
           "risk_pct": 19.9,
-          "volume_ratio": 1.19,
+          "volume_ratio": 1.23,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3866,7 +3971,7 @@
           "pivot": 451.5731,
           "stop": 190.91,
           "risk_pct": 22.2,
-          "volume_ratio": 1.16,
+          "volume_ratio": 1.2,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3883,7 +3988,7 @@
           "pivot": 151.18,
           "stop": 65.48,
           "risk_pct": 22.2,
-          "volume_ratio": 0.79,
+          "volume_ratio": 0.82,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3900,7 +4005,7 @@
           "pivot": 170.071,
           "stop": 92.27,
           "risk_pct": 23.4,
-          "volume_ratio": 1.82,
+          "volume_ratio": 1.98,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3917,7 +4022,7 @@
           "pivot": 280.83,
           "stop": 75.6001,
           "risk_pct": 28.8,
-          "volume_ratio": 0.89,
+          "volume_ratio": 0.93,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3934,7 +4039,7 @@
           "pivot": 117.49,
           "stop": 37.4,
           "risk_pct": 32.6,
-          "volume_ratio": 1.43,
+          "volume_ratio": 1.5,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3951,7 +4056,7 @@
           "pivot": 49.37,
           "stop": 11.3429,
           "risk_pct": 20.0,
-          "volume_ratio": 1.4,
+          "volume_ratio": 1.49,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3968,7 +4073,7 @@
           "pivot": 302.354,
           "stop": 211.6223,
           "risk_pct": 0.6,
-          "volume_ratio": 0.63,
+          "volume_ratio": 0.69,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -3993,7 +4098,7 @@
           "pivot": 476.5364,
           "stop": 301.4271,
           "risk_pct": 10.1,
-          "volume_ratio": 1.3,
+          "volume_ratio": 1.52,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4010,7 +4115,7 @@
           "pivot": 864.3656,
           "stop": 683.7311,
           "risk_pct": 0.5,
-          "volume_ratio": 0.84,
+          "volume_ratio": 1.04,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4027,7 +4132,7 @@
           "pivot": 309.3285,
           "stop": 258.1607,
           "risk_pct": 5.7,
-          "volume_ratio": 1.69,
+          "volume_ratio": 1.76,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4044,7 +4149,7 @@
           "pivot": 168.748,
           "stop": 135.4292,
           "risk_pct": 3.2,
-          "volume_ratio": 0.77,
+          "volume_ratio": 0.92,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4061,7 +4166,7 @@
           "pivot": 400.715,
           "stop": 352.8885,
           "risk_pct": 13.8,
-          "volume_ratio": 1.06,
+          "volume_ratio": 1.16,
           "cycle": {
             "date": "2026-12-14",
             "state": "emerging"
@@ -4078,7 +4183,7 @@
           "pivot": 111.248,
           "stop": 56.603,
           "risk_pct": 16.5,
-          "volume_ratio": 0.71,
+          "volume_ratio": 0.8,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4103,7 +4208,7 @@
           "pivot": 724.6761,
           "stop": 617.0776,
           "risk_pct": 6.2,
-          "volume_ratio": 1.15,
+          "volume_ratio": 1.3,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4120,7 +4225,7 @@
           "pivot": 99.4903,
           "stop": 80.46,
           "risk_pct": 3.1,
-          "volume_ratio": 1.73,
+          "volume_ratio": 1.77,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4137,7 +4242,7 @@
           "pivot": 73.295,
           "stop": 36.9065,
           "risk_pct": 23.6,
-          "volume_ratio": 0.92,
+          "volume_ratio": 1.06,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4154,7 +4259,7 @@
           "pivot": 594.6864,
           "stop": 265.0,
           "risk_pct": 25.2,
-          "volume_ratio": 0.83,
+          "volume_ratio": 0.97,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4171,7 +4276,7 @@
           "pivot": 45.77,
           "stop": 20.7638,
           "risk_pct": 20.3,
-          "volume_ratio": 0.74,
+          "volume_ratio": 0.77,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4188,7 +4293,7 @@
           "pivot": 290.34,
           "stop": 245.7311,
           "risk_pct": 11.2,
-          "volume_ratio": 1.24,
+          "volume_ratio": 1.62,
           "cycle": {
             "date": "2026-12-14",
             "state": "emerging"
@@ -4213,7 +4318,7 @@
           "pivot": 238.685,
           "stop": 67.02,
           "risk_pct": 27.4,
-          "volume_ratio": 3.72,
+          "volume_ratio": 3.96,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4230,7 +4335,7 @@
           "pivot": 300.0658,
           "stop": 160.03,
           "risk_pct": 16.6,
-          "volume_ratio": 0.83,
+          "volume_ratio": 0.98,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4247,7 +4352,7 @@
           "pivot": 254.1,
           "stop": 161.4971,
           "risk_pct": 35.9,
-          "volume_ratio": 1.22,
+          "volume_ratio": 1.35,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4264,7 +4369,7 @@
           "pivot": 677.5825,
           "stop": 236.0,
           "risk_pct": 25.5,
-          "volume_ratio": 0.99,
+          "volume_ratio": 1.05,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4281,7 +4386,7 @@
           "pivot": 1882.0781,
           "stop": 944.1963,
           "risk_pct": 22.4,
-          "volume_ratio": 0.84,
+          "volume_ratio": 1.0,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4298,7 +4403,7 @@
           "pivot": 235.7449,
           "stop": 162.786,
           "risk_pct": 2.5,
-          "volume_ratio": 0.98,
+          "volume_ratio": 1.01,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4315,7 +4420,7 @@
           "pivot": 229.96,
           "stop": 121.72,
           "risk_pct": 4.7,
-          "volume_ratio": 0.92,
+          "volume_ratio": 0.97,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4332,7 +4437,7 @@
           "pivot": 49.47,
           "stop": 36.5,
           "risk_pct": 12.0,
-          "volume_ratio": 1.09,
+          "volume_ratio": 1.12,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4351,7 +4456,7 @@
           "pivot": 58.76,
           "stop": 48.8762,
           "risk_pct": 10.8,
-          "volume_ratio": 1.05,
+          "volume_ratio": 1.09,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4370,7 +4475,7 @@
           "pivot": 37.6999,
           "stop": 25.3035,
           "risk_pct": 35.6,
-          "volume_ratio": 1.93,
+          "volume_ratio": 2.04,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4389,7 +4494,7 @@
           "pivot": 20.545,
           "stop": 16.7562,
           "risk_pct": 12.7,
-          "volume_ratio": 1.12,
+          "volume_ratio": 1.18,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4408,7 +4513,7 @@
           "pivot": 9.57,
           "stop": 7.2062,
           "risk_pct": 0.6,
-          "volume_ratio": 0.79,
+          "volume_ratio": 0.97,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4427,7 +4532,7 @@
           "pivot": 255.98,
           "stop": 204.7723,
           "risk_pct": 14.8,
-          "volume_ratio": 1.23,
+          "volume_ratio": 1.31,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4446,7 +4551,7 @@
           "pivot": 267.0472,
           "stop": null,
           "risk_pct": null,
-          "volume_ratio": 0.95,
+          "volume_ratio": 1.14,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4463,7 +4568,7 @@
           "pivot": 212.9399,
           "stop": 181.5692,
           "risk_pct": 11.1,
-          "volume_ratio": 0.71,
+          "volume_ratio": 0.78,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4482,7 +4587,7 @@
           "pivot": 159.5,
           "stop": 75.475,
           "risk_pct": 5.1,
-          "volume_ratio": 1.1,
+          "volume_ratio": 1.33,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4499,7 +4604,7 @@
           "pivot": 481.24,
           "stop": 386.5554,
           "risk_pct": 20.7,
-          "volume_ratio": 1.17,
+          "volume_ratio": 1.23,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4518,7 +4623,7 @@
           "pivot": 384.56,
           "stop": 251.0802,
           "risk_pct": 14.9,
-          "volume_ratio": 0.93,
+          "volume_ratio": 1.07,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4535,7 +4640,7 @@
           "pivot": 286.9899,
           "stop": 244.3538,
           "risk_pct": 4.2,
-          "volume_ratio": 1.12,
+          "volume_ratio": 1.18,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4552,7 +4657,7 @@
           "pivot": 244.9899,
           "stop": 203.51,
           "risk_pct": 9.1,
-          "volume_ratio": 0.78,
+          "volume_ratio": 0.81,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4571,7 +4676,7 @@
           "pivot": 389.0,
           "stop": 321.2562,
           "risk_pct": 14.3,
-          "volume_ratio": 1.67,
+          "volume_ratio": 1.9,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4590,7 +4695,7 @@
           "pivot": 300.68,
           "stop": 149.84,
           "risk_pct": 26.2,
-          "volume_ratio": 1.33,
+          "volume_ratio": 1.38,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4607,7 +4712,79 @@
           "pivot": 79.44,
           "stop": 27.84,
           "risk_pct": 16.1,
-          "volume_ratio": 0.8,
+          "volume_ratio": 0.83,
+          "cycle": {
+            "date": "2026-12-14",
+            "state": "other"
+          }
+        },
+        "ATEN": {
+          "stage": "watch",
+          "date": "2026-12-14",
+          "reason": "중기 상승 구조를 관찰합니다. 주봉 돌파·거래량·위험 조건은 아직 확인되지 않았습니다.",
+          "close": 44.19,
+          "ma13": 30.0368,
+          "ma26": 29.9569,
+          "ma52": 26.6387,
+          "pivot": 40.85,
+          "stop": 30.0368,
+          "risk_pct": 32.0,
+          "volume_ratio": 2.32,
+          "cycle": {
+            "date": "2026-12-14",
+            "state": "candidate",
+            "weeks": 0,
+            "first_date": "2026-12-14"
+          }
+        },
+        "SILC": {
+          "stage": "watch",
+          "date": "2026-12-14",
+          "reason": "중기 상승 구조를 관찰합니다. 주봉 돌파·거래량·위험 조건은 아직 확인되지 않았습니다.",
+          "close": 53.28,
+          "ma13": 40.4192,
+          "ma26": 41.6829,
+          "ma52": 34.4207,
+          "pivot": 63.0,
+          "stop": 40.4192,
+          "risk_pct": 24.1,
+          "volume_ratio": 1.91,
+          "cycle": {
+            "date": "2026-12-14",
+            "state": "other"
+          }
+        },
+        "RDWR": {
+          "stage": "watch",
+          "date": "2026-12-14",
+          "reason": "중기 상승 구조를 관찰합니다. 주봉 돌파·거래량·위험 조건은 아직 확인되지 않았습니다.",
+          "close": 47.5,
+          "ma13": 34.2862,
+          "ma26": 31.6023,
+          "ma52": 28.7624,
+          "pivot": 44.64,
+          "stop": 34.2862,
+          "risk_pct": 27.8,
+          "volume_ratio": 3.24,
+          "cycle": {
+            "date": "2026-12-14",
+            "state": "candidate",
+            "weeks": 7,
+            "first_date": "2026-10-26"
+          }
+        },
+        "AKAM": {
+          "stage": "hold",
+          "date": "2026-12-14",
+          "reason": "26주·52주 추세 또는 현재 주가 위치가 주봉 진입 기준에 미달합니다.",
+          "close": 119.17,
+          "ma13": 98.8777,
+          "ma26": 106.1058,
+          "ma52": 108.5673,
+          "pivot": 128.46,
+          "stop": 98.8777,
+          "risk_pct": 17.0,
+          "volume_ratio": 1.16,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4624,7 +4801,7 @@
           "pivot": 1475.25,
           "stop": 1314.9119,
           "risk_pct": 0.0,
-          "volume_ratio": 1.09,
+          "volume_ratio": 1.33,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4643,7 +4820,7 @@
           "pivot": 192.32,
           "stop": 165.19,
           "risk_pct": 7.2,
-          "volume_ratio": 1.21,
+          "volume_ratio": 1.39,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4662,7 +4839,7 @@
           "pivot": 169.89,
           "stop": 153.3662,
           "risk_pct": 3.2,
-          "volume_ratio": 0.88,
+          "volume_ratio": 1.03,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4679,7 +4856,7 @@
           "pivot": 280.8,
           "stop": 221.8562,
           "risk_pct": 7.9,
-          "volume_ratio": 0.89,
+          "volume_ratio": 0.94,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4698,7 +4875,7 @@
           "pivot": 89.09,
           "stop": 50.09,
           "risk_pct": 26.0,
-          "volume_ratio": 0.68,
+          "volume_ratio": 0.72,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4715,7 +4892,7 @@
           "pivot": 309.345,
           "stop": 191.25,
           "risk_pct": 18.1,
-          "volume_ratio": 0.69,
+          "volume_ratio": 0.71,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4732,7 +4909,7 @@
           "pivot": 437.4083,
           "stop": 271.85,
           "risk_pct": 13.2,
-          "volume_ratio": 1.07,
+          "volume_ratio": 1.11,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4749,7 +4926,7 @@
           "pivot": 325.99,
           "stop": 242.35,
           "risk_pct": 10.4,
-          "volume_ratio": 0.72,
+          "volume_ratio": 0.95,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4766,7 +4943,7 @@
           "pivot": 155.0115,
           "stop": 130.5284,
           "risk_pct": 4.0,
-          "volume_ratio": 1.3,
+          "volume_ratio": 1.51,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4783,7 +4960,7 @@
           "pivot": 288.8093,
           "stop": 243.9535,
           "risk_pct": 4.0,
-          "volume_ratio": 1.23,
+          "volume_ratio": 1.47,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4800,7 +4977,7 @@
           "pivot": 102.81,
           "stop": 68.4046,
           "risk_pct": 4.1,
-          "volume_ratio": 0.94,
+          "volume_ratio": 0.97,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4817,7 +4994,7 @@
           "pivot": 219.7126,
           "stop": 93.68,
           "risk_pct": 28.1,
-          "volume_ratio": 1.09,
+          "volume_ratio": 1.16,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4834,7 +5011,7 @@
           "pivot": 229.7485,
           "stop": 212.3097,
           "risk_pct": 3.8,
-          "volume_ratio": 1.64,
+          "volume_ratio": 1.7,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4853,7 +5030,7 @@
           "pivot": 488.5317,
           "stop": 447.6323,
           "risk_pct": 5.9,
-          "volume_ratio": 1.56,
+          "volume_ratio": 1.61,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4872,7 +5049,7 @@
           "pivot": 178.757,
           "stop": 141.8657,
           "risk_pct": 9.4,
-          "volume_ratio": 1.87,
+          "volume_ratio": 1.91,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4891,7 +5068,7 @@
           "pivot": 571.75,
           "stop": 484.08,
           "risk_pct": 7.8,
-          "volume_ratio": 1.32,
+          "volume_ratio": 1.37,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -4910,7 +5087,7 @@
           "pivot": 225.5555,
           "stop": 194.5965,
           "risk_pct": 3.5,
-          "volume_ratio": 1.0,
+          "volume_ratio": 1.21,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4927,7 +5104,7 @@
           "pivot": 241.0895,
           "stop": 155.56,
           "risk_pct": 0.5,
-          "volume_ratio": 1.5,
+          "volume_ratio": 1.7,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4944,7 +5121,7 @@
           "pivot": 86.83,
           "stop": 58.2192,
           "risk_pct": 2.9,
-          "volume_ratio": 1.33,
+          "volume_ratio": 1.39,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4961,7 +5138,7 @@
           "pivot": 388.2497,
           "stop": 319.7087,
           "risk_pct": 5.8,
-          "volume_ratio": 1.41,
+          "volume_ratio": 1.63,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -4978,7 +5155,7 @@
           "pivot": 653.127,
           "stop": 574.4239,
           "risk_pct": 4.4,
-          "volume_ratio": 0.92,
+          "volume_ratio": 1.19,
           "cycle": {
             "date": "2026-12-14",
             "state": "emerging"
@@ -4995,7 +5172,7 @@
           "pivot": 309.6343,
           "stop": 219.2836,
           "risk_pct": 8.8,
-          "volume_ratio": 0.84,
+          "volume_ratio": 1.01,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5012,7 +5189,7 @@
           "pivot": 596.03,
           "stop": 535.5446,
           "risk_pct": 4.5,
-          "volume_ratio": 1.06,
+          "volume_ratio": 1.31,
           "cycle": {
             "date": "2026-12-14",
             "state": "emerging"
@@ -5029,7 +5206,7 @@
           "pivot": 305.9929,
           "stop": 255.9888,
           "risk_pct": 3.0,
-          "volume_ratio": 0.79,
+          "volume_ratio": 0.9,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5046,7 +5223,7 @@
           "pivot": 67.1,
           "stop": 26.6,
           "risk_pct": 20.6,
-          "volume_ratio": 0.98,
+          "volume_ratio": 1.02,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5063,7 +5240,7 @@
           "pivot": 207.83,
           "stop": 122.3992,
           "risk_pct": 10.9,
-          "volume_ratio": 1.1,
+          "volume_ratio": 1.14,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5080,7 +5257,7 @@
           "pivot": 429.42,
           "stop": 313.96,
           "risk_pct": 6.0,
-          "volume_ratio": 0.71,
+          "volume_ratio": 0.81,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5097,7 +5274,7 @@
           "pivot": 80.0671,
           "stop": 45.385,
           "risk_pct": 10.8,
-          "volume_ratio": 1.05,
+          "volume_ratio": 1.22,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5114,7 +5291,7 @@
           "pivot": 62.47,
           "stop": 31.9,
           "risk_pct": 9.1,
-          "volume_ratio": 1.18,
+          "volume_ratio": 1.34,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5131,7 +5308,7 @@
           "pivot": 126.74,
           "stop": 61.26,
           "risk_pct": 16.2,
-          "volume_ratio": 0.94,
+          "volume_ratio": 0.98,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5148,7 +5325,7 @@
           "pivot": 682.16,
           "stop": 629.0011,
           "risk_pct": 3.9,
-          "volume_ratio": 1.04,
+          "volume_ratio": 1.4,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -5175,7 +5352,7 @@
           "pivot": 1076.8157,
           "stop": 768.1893,
           "risk_pct": 6.7,
-          "volume_ratio": 0.91,
+          "volume_ratio": 1.14,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5192,7 +5369,7 @@
           "pivot": 364.6807,
           "stop": 301.0,
           "risk_pct": 1.1,
-          "volume_ratio": 1.6,
+          "volume_ratio": 1.83,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5209,7 +5386,7 @@
           "pivot": 208.33,
           "stop": 90.32,
           "risk_pct": 3.6,
-          "volume_ratio": 1.02,
+          "volume_ratio": 1.06,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5243,7 +5420,7 @@
           "pivot": 441.49,
           "stop": 407.7638,
           "risk_pct": 4.8,
-          "volume_ratio": 1.11,
+          "volume_ratio": 1.4,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -5262,7 +5439,7 @@
           "pivot": 51.8494,
           "stop": 22.25,
           "risk_pct": 26.2,
-          "volume_ratio": 0.92,
+          "volume_ratio": 0.96,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5279,7 +5456,7 @@
           "pivot": 72.4651,
           "stop": 44.01,
           "risk_pct": 10.8,
-          "volume_ratio": 1.72,
+          "volume_ratio": 1.77,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5296,7 +5473,7 @@
           "pivot": 392.78,
           "stop": 297.69,
           "risk_pct": 9.5,
-          "volume_ratio": 0.68,
+          "volume_ratio": 0.71,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5313,7 +5490,7 @@
           "pivot": 110.9697,
           "stop": 91.87,
           "risk_pct": 4.2,
-          "volume_ratio": 0.84,
+          "volume_ratio": 0.94,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5330,7 +5507,7 @@
           "pivot": 269.33,
           "stop": 214.7769,
           "risk_pct": 15.1,
-          "volume_ratio": 0.77,
+          "volume_ratio": 0.93,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -5349,7 +5526,7 @@
           "pivot": 194.9207,
           "stop": 175.9518,
           "risk_pct": 3.0,
-          "volume_ratio": 0.72,
+          "volume_ratio": 0.91,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -5368,7 +5545,7 @@
           "pivot": 88.6,
           "stop": 67.3519,
           "risk_pct": 13.1,
-          "volume_ratio": 1.18,
+          "volume_ratio": 1.76,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -5387,7 +5564,7 @@
           "pivot": 719.55,
           "stop": 617.2138,
           "risk_pct": 5.5,
-          "volume_ratio": 1.08,
+          "volume_ratio": 1.15,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -5406,7 +5583,7 @@
           "pivot": 95.22,
           "stop": null,
           "risk_pct": null,
-          "volume_ratio": 2.31,
+          "volume_ratio": 2.59,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5423,7 +5600,7 @@
           "pivot": 161.112,
           "stop": 129.9579,
           "risk_pct": 0.5,
-          "volume_ratio": 1.02,
+          "volume_ratio": 1.28,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5440,7 +5617,7 @@
           "pivot": 6574.99,
           "stop": null,
           "risk_pct": null,
-          "volume_ratio": 1.06,
+          "volume_ratio": 1.3,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5457,7 +5634,7 @@
           "pivot": 172.66,
           "stop": 141.7277,
           "risk_pct": 7.7,
-          "volume_ratio": 0.82,
+          "volume_ratio": 0.95,
           "cycle": {
             "date": "2026-12-14",
             "state": "emerging"
@@ -5474,7 +5651,7 @@
           "pivot": 158.7562,
           "stop": 119.7287,
           "risk_pct": 7.9,
-          "volume_ratio": 1.25,
+          "volume_ratio": 1.44,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5499,7 +5676,7 @@
           "pivot": 16.19,
           "stop": 10.035,
           "risk_pct": 9.0,
-          "volume_ratio": 0.89,
+          "volume_ratio": 0.99,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5516,7 +5693,7 @@
           "pivot": 132.9254,
           "stop": 120.8126,
           "risk_pct": 0.8,
-          "volume_ratio": 1.28,
+          "volume_ratio": 1.32,
           "cycle": {
             "date": "2026-12-14",
             "state": "emerging"
@@ -5533,7 +5710,7 @@
           "pivot": 1118.45,
           "stop": 1007.3359,
           "risk_pct": 3.2,
-          "volume_ratio": 1.29,
+          "volume_ratio": 1.33,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -5552,7 +5729,7 @@
           "pivot": 180.86,
           "stop": 160.5016,
           "risk_pct": 3.8,
-          "volume_ratio": 0.83,
+          "volume_ratio": 1.08,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -5571,7 +5748,7 @@
           "pivot": 363.36,
           "stop": 325.5971,
           "risk_pct": 2.0,
-          "volume_ratio": 0.97,
+          "volume_ratio": 1.23,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5588,7 +5765,7 @@
           "pivot": 255.924,
           "stop": 189.17,
           "risk_pct": 5.1,
-          "volume_ratio": 1.67,
+          "volume_ratio": 1.72,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5605,7 +5782,7 @@
           "pivot": 188.8731,
           "stop": 157.8934,
           "risk_pct": 6.4,
-          "volume_ratio": 1.11,
+          "volume_ratio": 1.35,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5622,7 +5799,7 @@
           "pivot": 115.67,
           "stop": 97.2422,
           "risk_pct": 10.9,
-          "volume_ratio": 0.63,
+          "volume_ratio": 0.8,
           "cycle": {
             "date": "2026-12-14",
             "state": "emerging"
@@ -5639,7 +5816,7 @@
           "pivot": 139.555,
           "stop": 106.9137,
           "risk_pct": 6.2,
-          "volume_ratio": 1.21,
+          "volume_ratio": 1.66,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5656,7 +5833,7 @@
           "pivot": 93.7,
           "stop": 83.1231,
           "risk_pct": 2.3,
-          "volume_ratio": 3.32,
+          "volume_ratio": 3.41,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5673,7 +5850,7 @@
           "pivot": 161.9555,
           "stop": 138.2946,
           "risk_pct": 1.2,
-          "volume_ratio": 1.09,
+          "volume_ratio": 1.35,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5690,7 +5867,7 @@
           "pivot": 3426.13,
           "stop": 2730.65,
           "risk_pct": 6.8,
-          "volume_ratio": 0.8,
+          "volume_ratio": 0.95,
           "cycle": {
             "date": "2026-12-14",
             "state": "emerging"
@@ -5707,7 +5884,7 @@
           "pivot": 97.37,
           "stop": 83.01,
           "risk_pct": 3.7,
-          "volume_ratio": 1.34,
+          "volume_ratio": 1.38,
           "cycle": {
             "date": "2026-12-14",
             "state": "emerging"
@@ -5724,7 +5901,7 @@
           "pivot": 248.9446,
           "stop": 230.6467,
           "risk_pct": 2.4,
-          "volume_ratio": 0.98,
+          "volume_ratio": 1.18,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -5743,7 +5920,7 @@
           "pivot": 132.8578,
           "stop": 116.2685,
           "risk_pct": 10.0,
-          "volume_ratio": 1.53,
+          "volume_ratio": 1.78,
           "cycle": {
             "date": "2026-12-14",
             "state": "candidate",
@@ -5762,7 +5939,7 @@
           "pivot": 16.03,
           "stop": 13.43,
           "risk_pct": 13.9,
-          "volume_ratio": 1.0,
+          "volume_ratio": 1.15,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5779,7 +5956,7 @@
           "pivot": 86.9393,
           "stop": 57.2353,
           "risk_pct": 7.1,
-          "volume_ratio": 0.96,
+          "volume_ratio": 1.1,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5796,7 +5973,7 @@
           "pivot": 1.9731,
           "stop": 0.9892,
           "risk_pct": 5.8,
-          "volume_ratio": 0.75,
+          "volume_ratio": 0.81,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5813,7 +5990,7 @@
           "pivot": 10.172,
           "stop": 8.04,
           "risk_pct": 3.2,
-          "volume_ratio": 1.43,
+          "volume_ratio": 1.67,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5830,7 +6007,7 @@
           "pivot": 1.19,
           "stop": null,
           "risk_pct": null,
-          "volume_ratio": 0.53,
+          "volume_ratio": 0.61,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5847,7 +6024,7 @@
           "pivot": 4.8082,
           "stop": 2.405,
           "risk_pct": 1.4,
-          "volume_ratio": 0.71,
+          "volume_ratio": 0.96,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5864,7 +6041,7 @@
           "pivot": 10.5681,
           "stop": 7.5,
           "risk_pct": 5.5,
-          "volume_ratio": 1.12,
+          "volume_ratio": 1.17,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5881,7 +6058,7 @@
           "pivot": 23.0275,
           "stop": 16.515,
           "risk_pct": 5.7,
-          "volume_ratio": 1.2,
+          "volume_ratio": 1.48,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5898,7 +6075,7 @@
           "pivot": 31.5214,
           "stop": 25.615,
           "risk_pct": 0.1,
-          "volume_ratio": 1.15,
+          "volume_ratio": 1.54,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
@@ -5915,14 +6092,14 @@
           "pivot": 46.74,
           "stop": 36.47,
           "risk_pct": 1.1,
-          "volume_ratio": 1.16,
+          "volume_ratio": 1.19,
           "cycle": {
             "date": "2026-12-14",
             "state": "other"
           }
         }
       },
-      "completed_at": "2026-12-19T10:10+09:00",
+      "completed_at": "2026-12-21T11:11+09:00",
       "cycle_version": 1,
       "week_start": "2026-12-14"
     }
