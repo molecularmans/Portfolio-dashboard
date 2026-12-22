@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 00:13:23",
+  "updated_at": "2026-12-22 16:25:47",
   "groups": [
     {
       "group_name": "지수",
@@ -176,6 +176,12 @@
       "name": "",
       "group_name": "주도주후보",
       "sort_order": 8
+    },
+    {
+      "ticker": "OUST",
+      "name": "",
+      "group_name": "주도주후보",
+      "sort_order": 9
     },
     {
       "ticker": "NVDA",
@@ -860,12 +866,6 @@
       "name": "",
       "group_name": "금융",
       "sort_order": 8
-    },
-    {
-      "ticker": "OUST",
-      "name": "",
-      "group_name": "피지컬AI",
-      "sort_order": 0
     },
     {
       "ticker": "CGNX",
