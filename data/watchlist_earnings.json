@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T09:57:13+09:00",
+  "updated_at": "2026-12-24T09:56:53+09:00",
   "records": {
     "AAPL": {
       "reported_on": "2026-11-03",
@@ -289,8 +289,8 @@
       "eps_estimate": 4.93,
       "revenue": 75767000000,
       "revenue_estimate": 74900440088,
-      "accession": "0000909832-26-000181",
-      "form": "8-K"
+      "accession": "0000909832-26-000185",
+      "form": "10-Q"
     },
     "CRDO": {
       "reported_on": "2026-12-02",
