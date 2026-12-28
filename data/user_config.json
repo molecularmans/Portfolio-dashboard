@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 02:16:08",
+  "updated_at": "2026-12-28 07:21:48",
   "groups": [
     {
       "group_name": "지수",
@@ -194,6 +194,12 @@
       "name": "",
       "group_name": "주도주후보",
       "sort_order": 11
+    },
+    {
+      "ticker": "FRSH",
+      "name": "",
+      "group_name": "주도주후보",
+      "sort_order": 12
     },
     {
       "ticker": "NVDA",
