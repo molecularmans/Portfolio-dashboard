@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:26:26",
+  "updated_at": "2026-12-28 02:16:08",
   "groups": [
     {
       "group_name": "지수",
@@ -188,6 +188,12 @@
       "name": "",
       "group_name": "주도주후보",
       "sort_order": 10
+    },
+    {
+      "ticker": "TWST",
+      "name": "",
+      "group_name": "주도주후보",
+      "sort_order": 11
     },
     {
       "ticker": "NVDA",
@@ -710,12 +716,6 @@
       "name": "",
       "group_name": "헬스케어,바이오",
       "sort_order": 12
-    },
-    {
-      "ticker": "TWST",
-      "name": "",
-      "group_name": "헬스케어,바이오",
-      "sort_order": 13
     },
     {
       "ticker": "IBB",
