@@ -2,7 +2,7 @@
   "schema_version": 1,
   "screens": {
     "D": {
-      "scan_day": "2026-12-31",
+      "scan_day": "2027-01-01",
       "tickers": [
         "QQQ",
         "SPY",
@@ -2646,7 +2646,7 @@
           }
         },
         "VMRK": {
-          "stage": "hold",
+          "stage": "setup",
           "date": "2026-12-31",
           "research_market": {
             "date": "2026-12-31",
@@ -3106,7 +3106,7 @@
           }
         }
       },
-      "completed_at": "2027-01-01T10:04+09:00",
+      "completed_at": "2027-01-02T12:46+09:00",
       "engine_version": "v5"
     },
     "W": {
